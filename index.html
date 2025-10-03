@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Your Name</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Creative Professional</h1>
+                <p class="hero-subtitle">UI/UX Designer • AI/ML Engineer • Product Manager • Baker</p>
+                <p class="hero-description">Passionate about creating beautiful experiences, intelligent solutions, and delicious treats.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-placeholder">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a multidisciplinary creative professional with expertise spanning UI/UX design, artificial intelligence, product management, and the art of baking. My journey combines technical innovation with creative expression.</p>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>Design & UX</h3>
+                            <ul>
+                                <li>User Interface Design</li>
+                                <li>User Experience Research</li>
+                                <li>Prototyping & Wireframing</li>
+                                <li>Design Systems</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>AI & Machine Learning</h3>
+                            <ul>
+                                <li>Deep Learning</li>
+                                <li>Computer Vision</li>
+                                <li>Natural Language Processing</li>
+                                <li>Model Deployment</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Product Management</h3>
+                            <ul>
+                                <li>Strategy & Planning</li>
+                                <li>User Research</li>
+                                <li>Agile Methodologies</li>
+                                <li>Data-Driven Decisions</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Baking & Pastry</h3>
+                            <ul>
+                                <li>Artisan Bread Making</li>
+                                <li>Pastry Techniques</li>
+                                <li>Recipe Development</li>
+                                <li>Food Photography</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ui-ux">UI/UX</button>
+                <button class="filter-btn" data-filter="ai-ml">AI/ML</button>
+                <button class="filter-btn" data-filter="product">Product</button>
+                <button class="filter-btn" data-filter="baking">Baking</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- UI/UX Projects -->
+                <div class="portfolio-item" data-category="ui-ux">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Mobile App Design</h3>
+                            <p>E-commerce mobile application with intuitive user experience</p>
+                            <a href="#" class="portfolio-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="ui-ux">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Web Dashboard</h3>
+                            <p>Analytics dashboard with data visualization</p>
+                            <a href="#" class="portfolio-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI/ML Projects -->
+                <div class="portfolio-item" data-category="ai-ml">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Image Classification Model</h3>
+                            <p>Deep learning model for medical image analysis</p>
+                            <a href="#" class="portfolio-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="ai-ml">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Chatbot System</h3>
+                            <p>NLP-powered customer service automation</p>
+                            <a href="#" class="portfolio-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Projects -->
+                <div class="portfolio-item" data-category="product">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Product Strategy</h3>
+                            <p>Market analysis and product roadmap development</p>
+                            <a href="#" class="portfolio-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="product">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>User Research Study</h3>
+                            <p>Comprehensive user behavior analysis</p>
+                            <a href="#" class="portfolio-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Baking Projects -->
+                <div class="portfolio-item" data-category="baking">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-birthday-cake"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Wedding Cake Collection</h3>
+                            <p>Custom-designed wedding cakes and desserts</p>
+                            <a href="#" class="portfolio-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="baking">
+                    <div class="portfolio-image">
+                        <div class="portfolio-placeholder">
+                            <i class="fas fa-cookie-bite"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Artisan Bread Series</h3>
+                            <p>Traditional sourdough and specialty breads</p>
+                            <a href="#" class="portfolio-link">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>your.email@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Your City, Country</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
